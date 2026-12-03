@@ -31,13 +31,13 @@ const CHRISTMAS_PRODUCTS = [
     variantLabel: "Chocolate",
     variants: [
       { id: "christmas-postcard-mini-dark", label: "Dark chocolate" },
-      { id: "christmas-postcard-mini-white", label: "White chocolate" },
+      { id: "christmas-postcard-mini-white", label: "Milk chocolate" },
     ],
   },
   {
     id: "christmas-assorted-cookie-tin",
     name: "Assorted Butter Cookie Tin (Christmas)",
-    sizeLabel: "Festive assortment",
+    sizeLabel: "250 g",
     imageZoom: "1",
   },
 ];

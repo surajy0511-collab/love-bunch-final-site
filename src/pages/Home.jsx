@@ -31,7 +31,7 @@ export default function Home() {
     "christmas-baath-cake-500g": { name: "Ba’ath Cake — 500 g", price: 600, image: "./images/christmas-baath-cake.jpg" },
     "christmas-baath-cake-1kg": { name: "Ba’ath Cake — 1 kg", price: 1000, image: "./images/christmas-baath-cake.jpg" },
     "christmas-postcard-mini-dark": { name: "Post Card Mini Cookies — Dark Chocolate", price: 100, image: "./images/christmas-postcard-mini-cookies.jpg" },
-    "christmas-postcard-mini-white": { name: "Post Card Mini Cookies — White Chocolate", price: 100, image: "./images/christmas-postcard-mini-cookies.jpg" },
+    "christmas-postcard-mini-white": { name: "Post Card Mini Cookies — Milk Chocolate", price: 100, image: "./images/christmas-postcard-mini-cookies.jpg" },
     "christmas-assorted-cookie-tin": { name: "Assorted Butter Cookie Tin (Christmas)", price: 500, image: "./images/christmas-assorted-cookie-tin.jpg" }
   };
 
