@@ -2498,6 +2498,53 @@ em {
   white-space: nowrap;
   font-size: 12px;
 }
+.product-variant-picker {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 11px;
+  width: 100%;
+  max-width: 160px;
+  color: var(--brown);
+  font-size: 9px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.product-variant-picker select {
+  appearance: none;
+  width: 100%;
+  min-height: 36px;
+  padding: 8px 30px 8px 10px;
+  border: 1px solid rgba(53,19,15,.2);
+  border-radius: 3px;
+  background-color: var(--cream);
+  color: var(--brown);
+  font: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+  cursor: pointer;
+  transition: border-color .2s, box-shadow .2s;
+}
+.product-variant-picker::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid var(--burgundy);
+  border-bottom: 1.5px solid var(--burgundy);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+.product-variant-picker select:hover {
+  border-color: var(--burgundy);
+}
+.product-variant-picker select:focus-visible {
+  outline: 2px solid rgba(104,6,0,.4);
+  outline-offset: 2px;
+}
 .add-button {
   border: 1px solid var(--burgundy);
   color: var(--burgundy);
