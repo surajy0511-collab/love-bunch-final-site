@@ -17,7 +17,7 @@ const CHRISTMAS_PRODUCTS = [
   },
   {
     id: "christmas-baath-cake",
-    name: "Ba’ath Cake",
+    name: "Baath cake",
     sizeLabel: "500 g / 1 kg",
     variants: [
       { id: "christmas-baath-cake-500g", label: "500 g" },

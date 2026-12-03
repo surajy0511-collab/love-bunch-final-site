@@ -28,8 +28,8 @@ export default function Home() {
     "christmas-diy-cookie-kit": { name: "DIY Cookie Decorating Kit", price: 150, image: "./images/christmas-diy-cookie-kit.jpg" },
     "christmas-plum-cake-500g": { name: "Plum Cake (Alcoholic) — 500 g", price: 800, image: "./images/christmas-plum-cake.jpg" },
     "christmas-plum-cake-1kg": { name: "Plum Cake (Alcoholic) — 1 kg", price: 1400, image: "./images/christmas-plum-cake.jpg" },
-    "christmas-baath-cake-500g": { name: "Ba’ath Cake — 500 g", price: 600, image: "./images/christmas-baath-cake.jpg" },
-    "christmas-baath-cake-1kg": { name: "Ba’ath Cake — 1 kg", price: 1000, image: "./images/christmas-baath-cake.jpg" },
+    "christmas-baath-cake-500g": { name: "Baath cake — 500 g", price: 600, image: "./images/christmas-baath-cake.jpg" },
+    "christmas-baath-cake-1kg": { name: "Baath cake — 1 kg", price: 1000, image: "./images/christmas-baath-cake.jpg" },
     "christmas-postcard-mini-dark": { name: "Post Card Mini Cookies — Dark Chocolate", price: 100, image: "./images/christmas-postcard-mini-cookies.jpg" },
     "christmas-postcard-mini-white": { name: "Post Card Mini Cookies — Milk Chocolate", price: 100, image: "./images/christmas-postcard-mini-cookies.jpg" },
     "christmas-assorted-cookie-tin": { name: "Assorted Butter Cookie Tin (Christmas)", price: 500, image: "./images/christmas-assorted-cookie-tin.jpg" }
