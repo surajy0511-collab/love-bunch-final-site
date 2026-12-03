@@ -2403,12 +2403,21 @@ em {
 }
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  grid-auto-rows: 1fr;
   gap: 17px;
+}
+.product-grid > div {
+  display: flex;
+  min-width: 0;
 }
 .product-card {
   background: var(--cream);
   border: 1px solid rgba(53,19,15,.12);
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
   padding: 11px;
   transition: box-shadow .25s;
 }
@@ -2433,6 +2442,9 @@ em {
   justify-content: center;
   overflow: hidden;
 }
+.product-image.christmas-coming-soon-image {
+  min-height: 0 !important;
+}
 .product-image img {
   width: 100%;
   height: 100%;
@@ -2455,6 +2467,7 @@ em {
   align-items: center;
 }
 .product-info {
+  flex: 1;
   padding: 16px 5px 3px;
   display: flex;
   justify-content: space-between;
@@ -2504,6 +2517,20 @@ em {
 .add-button:disabled {
   opacity: .55;
   cursor: not-allowed;
+}
+.product-enquire-button {
+  border: 1px solid var(--burgundy);
+  color: var(--burgundy);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  padding: 8px 10px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.product-enquire-button:hover {
+  background: var(--burgundy);
+  color: var(--cream);
 }
 .manifesto {
   background: var(--brown);
@@ -3312,7 +3339,9 @@ em {
     gap: 10px;
   }
   .product-info {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
   .product-buy {
     flex-direction: row;
