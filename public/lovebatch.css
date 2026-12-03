@@ -2516,7 +2516,7 @@ em {
   width: 100%;
   min-height: 36px;
   padding: 8px 30px 8px 10px;
-  border: 1px solid rgba(53,19,15,.2);
+  border: 1px solid var(--brown);
   border-radius: 3px;
   background-color: var(--cream);
   color: var(--brown);
